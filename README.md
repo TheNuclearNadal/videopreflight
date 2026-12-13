@@ -37,7 +37,7 @@ below 100 (`--lang en` or `--lang it`), so «40» matches «forty». Lines betwe
 ## Install
 
 ```
-pip install git+https://github.com/<owner>/videopreflight
+pip install git+https://github.com/TheNuclearNadal/videopreflight
 ```
 
 or just copy the `videopreflight` folder: it is plain Python 3.10+.
