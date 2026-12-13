@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videopreflight"
+version = "0.1.0"
+description = "Check a rendered video before you publish it: format, duration, audio, black or frozen frames, speech vs script, subtitles."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["video", "ffmpeg", "qa", "whisper", "subtitles", "tiktok", "shorts"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Multimedia :: Video", "Environment :: Console"]
+
+[project.scripts]
+videopreflight = "videopreflight.__main__:main"
+
+[tool.setuptools]
+packages = ["videopreflight"]
